@@ -1,5 +1,5 @@
 
-# 👋 Olá! Eu sou Guilherme Silver
+# Guilherme Silver
 
 ### Analista de Dados | SQL | Power BI | Python
 
